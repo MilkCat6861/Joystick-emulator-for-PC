@@ -15,3 +15,4 @@ lsift-L3
 1\2\3\4-d-pad
 tab\enter-back\start
 ecs-stop program
+to start the program you need to start .exe file. working for all emulators and games
