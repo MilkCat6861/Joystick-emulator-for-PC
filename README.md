@@ -15,5 +15,5 @@ lsift-L3
 1\2\3\4-d-pad
 tab\enter-back\start
 esc-stop program
-to start the program you need to start .exe file. working for all emulators and games
+to start the program you need to start .exe file. working for all emulators and games.
 I don't recommend using this in games with strict anti-cheat
